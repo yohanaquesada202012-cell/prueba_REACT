@@ -1,14 +1,9 @@
-import './App.css'
-
+import Saludo from '/src/components/Saludo';
 function App() {
-
   return (
-      <main>
-      <h1>Catálogo SENA</h1>
-      <p>Proyecto base listo 🚀</p>
+    <main>
+      <Saludo />
     </main>
-  
-  )
+  );
 }
-
-export default App
+export default App;

@@ -1,3 +1,7 @@
-p{
+@import "tailwindcss";
+ p{
   color:blue
+}
+footer{
+  color:green
 }
